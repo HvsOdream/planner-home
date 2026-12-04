@@ -15,7 +15,7 @@ a { color:var(--cover); }
 .hero h1 { font-size:44px; line-height:1.25; font-weight:800; letter-spacing:-0.02em; text-wrap:balance; }
 .hero .sub { font-size:22px; font-weight:700; color:var(--ink-2); margin-top:14px; }
 .hero .lead { margin-top:20px; color:var(--ink-2); max-width:30em; }
-.status { display:inline-block; margin-top:28px; padding:9px 16px; border:1.5px solid var(--cover); border-radius:999px; font-size:14px; font-weight:700; }
+.status { display:inline-block; color:inherit; text-decoration:none; margin-top:28px; padding:9px 16px; border:1.5px solid var(--cover); border-radius:999px; font-size:14px; font-weight:700; }
 
 /* 노트 한 장 */
 .page { position:relative; background:#fff; border:1px solid var(--rule); border-radius:10px; padding:22px 20px 84px 46px; box-shadow:0 14px 34px rgba(30,47,79,.10);
