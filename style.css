@@ -59,3 +59,7 @@ footer .by img { display:block; height:44px; width:auto; }
   .top nav { display:flex; flex-wrap:wrap; gap:4px 14px; }
   .top nav a { margin-left:0; font-size:13px; }
 }
+/* 일본어·중국어는 낱말 사이 빈칸이 없어 글자 단위로 끊는다 */
+:lang(ja) body, :lang(zh) body { word-break:normal; line-break:strict; }
+footer .langs { display:block; margin-top:14px; font-size:13px; line-height:2; color:var(--muted); }
+footer .langs a { margin-right:0; color:var(--ink-2); text-decoration:none; }
